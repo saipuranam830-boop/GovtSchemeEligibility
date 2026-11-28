@@ -1,0 +1,28 @@
+{
+  "name": "scheme-saathi-ai",
+  "version": "1.0.0",
+  "description": "Government Welfare Scheme Eligibility Assistant - Agentic AI + RAG Full-Stack Application",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently --kill-others \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "schemesaathi",
+    "government-schemes",
+    "agentic-ai",
+    "rag",
+    "welfare-assistant",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "SchemeSaathi Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
