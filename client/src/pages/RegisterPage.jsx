@@ -5,7 +5,6 @@ import { GoogleAuthButton } from '../components/auth/GoogleAuthButton';
 import {
   User,
   ArrowRight,
-  ShieldCheck,
   AlertCircle,
 } from 'lucide-react';
 
@@ -19,13 +18,6 @@ export const RegisterPage = () => {
     mobile: '',
     password: '',
     confirmPassword: '',
-    age: '',
-    gender: 'Male',
-    state: 'Telangana',
-    district: '',
-    occupation: '',
-    annualIncome: '',
-    category: 'General',
   });
 
   const [error, setError] = useState('');
@@ -68,7 +60,7 @@ export const RegisterPage = () => {
 
   return (
     <div className="min-h-[85vh] flex items-center justify-center px-4 py-12">
-      <div className="max-w-2xl w-full">
+      <div className="max-w-lg w-full">
         <div className="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
           <div className="tricolor-bar" />
           <div className="p-8">
@@ -187,123 +179,12 @@ export const RegisterPage = () => {
                 </div>
               </div>
 
-              {/* Optional Citizen Profile Setup */}
-              <div className="space-y-4 pt-2">
-                <h3 className="text-xs font-bold uppercase tracking-wider text-emerald-900 border-b border-slate-100 pb-1 flex items-center gap-1.5">
-                  <ShieldCheck className="w-4 h-4 text-emerald-600" /> Citizen Demographic Profile (Optional)
-                </h3>
-
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-700 uppercase mb-1">
-                      Age
-                    </label>
-                    <input
-                      type="number"
-                      name="age"
-                      value={formData.age}
-                      onChange={handleChange}
-                      placeholder="e.g. 42"
-                      className="w-full px-3 py-2 text-xs rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:outline-none"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-700 uppercase mb-1">
-                      Gender
-                    </label>
-                    <select
-                      name="gender"
-                      value={formData.gender}
-                      onChange={handleChange}
-                      className="w-full px-3 py-2 text-xs rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:outline-none bg-white"
-                    >
-                      <option value="Male">Male</option>
-                      <option value="Female">Female</option>
-                      <option value="Other">Other</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-700 uppercase mb-1">
-                      State / Domicile
-                    </label>
-                    <select
-                      name="state"
-                      value={formData.state}
-                      onChange={handleChange}
-                      className="w-full px-3 py-2 text-xs rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:outline-none bg-white"
-                    >
-                      <option value="Telangana">Telangana</option>
-                      <option value="Andhra Pradesh">Andhra Pradesh</option>
-                      <option value="Uttar Pradesh">Uttar Pradesh</option>
-                      <option value="Maharashtra">Maharashtra</option>
-                      <option value="Bihar">Bihar</option>
-                      <option value="Karnataka">Karnataka</option>
-                      <option value="Tamil Nadu">Tamil Nadu</option>
-                      <option value="All India">Other / Pan-India</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-700 uppercase mb-1">
-                      Occupation
-                    </label>
-                    <select
-                      name="occupation"
-                      value={formData.occupation}
-                      onChange={handleChange}
-                      className="w-full px-3 py-2 text-xs rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:outline-none bg-white"
-                    >
-                      <option value="Farmer">Farmer</option>
-                      <option value="Student">Student</option>
-                      <option value="Self-Employed / Business">Self-Employed / Business</option>
-                      <option value="Street Vendor">Street Vendor</option>
-                      <option value="Unorganised Worker">Labour / Driver / Artisan</option>
-                      <option value="Retired / Senior">Retired / Senior Citizen</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-700 uppercase mb-1">
-                      Annual Income (₹)
-                    </label>
-                    <input
-                      type="number"
-                      name="annualIncome"
-                      value={formData.annualIncome}
-                      onChange={handleChange}
-                      placeholder="90000"
-                      className="w-full px-3 py-2 text-xs rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:outline-none"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-700 uppercase mb-1">
-                      Social Category
-                    </label>
-                    <select
-                      name="category"
-                      value={formData.category}
-                      onChange={handleChange}
-                      className="w-full px-3 py-2 text-xs rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:outline-none bg-white"
-                    >
-                      <option value="General">General</option>
-                      <option value="OBC">OBC</option>
-                      <option value="SC">SC</option>
-                      <option value="ST">ST</option>
-                      <option value="EWS">EWS</option>
-                    </select>
-                  </div>
-                </div>
-              </div>
-
               <button
                 type="submit"
                 disabled={loading}
                 className="w-full py-3 px-4 rounded-xl bg-blue-900 hover:bg-blue-950 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2"
               >
-                {loading ? 'Creating Profile...' : 'Complete Citizen Registration'}
+                {loading ? 'Creating Account...' : 'Register Citizen Account'}
                 <ArrowRight className="w-4 h-4" />
               </button>
             </form>
