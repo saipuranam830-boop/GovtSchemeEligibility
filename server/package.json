@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "dev:all": "concurrently --kill-others \"nodemon server.js\" \"npm run dev --prefix ../client\""
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.0",
@@ -22,6 +23,7 @@
     "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
+    "concurrently": "^9.1.2",
     "nodemon": "^3.1.9"
   }
 }

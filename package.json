@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "description": "GovtSchemeEligibility - Government Welfare Scheme Eligibility Assistant (Agentic AI + RAG Full-Stack Application)",
   "scripts": {
-    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
-    "server": "cd server && npm run dev",
-    "client": "cd client && npm run dev",
-    "dev": "concurrently --kill-others \"npm run server\" \"npm run client\"",
-    "build": "cd client && npm run build",
-    "start": "cd server && npm start"
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "dev": "npm --prefix server run dev:all",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
   },
   "keywords": [
     "govtschemeeligibility",
@@ -21,8 +21,5 @@
     "mongodb"
   ],
   "author": "GovtSchemeEligibility Team",
-  "license": "MIT",
-  "devDependencies": {
-    "concurrently": "^9.1.2"
-  }
+  "license": "MIT"
 }
