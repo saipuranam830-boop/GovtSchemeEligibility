@@ -1,5 +1,5 @@
 {
-  "name": "schemesaathi-server",
+  "name": "govtschemeeligibility-server",
   "version": "1.0.0",
   "description": "Backend API for Government Welfare Scheme Eligibility Assistant",
   "main": "server.js",

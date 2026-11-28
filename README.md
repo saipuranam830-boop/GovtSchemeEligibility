@@ -1,5 +1,5 @@
-# SchemeSaathi AI (స్కీమ్ సాథీ / स्कीम साथी)
-## Government Welfare Scheme Eligibility Assistant
+# GovtSchemeEligibility
+## Government Welfare Scheme Eligibility Assistant (SchemeSaathi AI)
 
 An **Agentic AI + RAG-Powered Government Welfare Scheme Eligibility Assistant** designed for Indian citizens (farmers, students, women beneficiaries, rural citizens, and senior citizens) to discover welfare schemes, verify deterministic eligibility, audit supporting documents, receive step-by-step application guidance, and monitor deadlines.
 

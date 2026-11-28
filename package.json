@@ -1,7 +1,7 @@
 {
-  "name": "scheme-saathi-ai",
+  "name": "govtschemeeligibility",
   "version": "1.0.0",
-  "description": "Government Welfare Scheme Eligibility Assistant - Agentic AI + RAG Full-Stack Application",
+  "description": "GovtSchemeEligibility - Government Welfare Scheme Eligibility Assistant (Agentic AI + RAG Full-Stack Application)",
   "scripts": {
     "install:all": "npm install && cd server && npm install && cd ../client && npm install",
     "server": "cd server && npm run dev",

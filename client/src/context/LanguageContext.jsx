@@ -2,7 +2,7 @@ import { createContext, useContext, useState } from 'react';
 
 const translations = {
   en: {
-    brandName: 'SchemeSaathi AI',
+    brandName: 'GovtSchemeEligibility',
     tagline: 'Government Welfare Scheme Eligibility Assistant',
     chooseLanguage: 'Choose Your Language',
     selectLangSubtitle: 'Select your preferred language to continue accessing government schemes.',
@@ -73,7 +73,7 @@ const translations = {
     disclaimer: 'Based on available official criteria, you appear potentially eligible. Final approval and fund disbursement remain subject to official verification by the respective Government department.',
   },
   te: {
-    brandName: 'స్కీమ్ సాథీ AI',
+    brandName: 'GovtSchemeEligibility (స్కీమ్ సాథీ)',
     tagline: 'ప్రభుత్వ సంక్షేమ పథకాల అర్హత సహాయకుడు',
     chooseLanguage: 'మీ భాషను ఎంచుకోండి',
     selectLangSubtitle: 'ప్రభుత్వ పథకాలను సులభంగా తెలుసుకోవడానికి మీ ప్రాధాన్యత భాషను ఎంచుకోండి.',
@@ -144,7 +144,7 @@ const translations = {
     disclaimer: 'అందుబాటులో ఉన్న అధికారిక నిబంధనల ప్రకారం మీరు అర్హులుగా గుర్తించబడ్డారు. తుది ఆమోదం సంబంధిత ప్రభుత్వ శాఖ నిర్ణయంపై ఆధారపడి ఉంటుంది.',
   },
   hi: {
-    brandName: 'स्कीम साथी AI',
+    brandName: 'GovtSchemeEligibility (स्कीम साथी)',
     tagline: 'सरकारी कल्याणकारी योजना पात्रता सहायक',
     chooseLanguage: 'अपनी भाषा चुनें',
     selectLangSubtitle: 'सरकारी योजनाओं तक निर्बाध पहुंच के लिए अपनी पसंदीदा भाषा चुनें।',
