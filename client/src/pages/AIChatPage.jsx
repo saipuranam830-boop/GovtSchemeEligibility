@@ -34,10 +34,10 @@ export const AIChatPage = () => {
       sender: 'ai',
       text:
         language === 'te'
-          ? 'నమస్కారం! నేను స్కీమ్ సాథీ AI సహాయకుడిని. మీ వయస్సు, వృత్తి, రాష్ట్రం మరియు ఆదాయం వివరాలు చెబితే, మీకు వర్తించే ప్రభుత్వ సంక్షేమ పథకాలను లెక్కిస్తాను.'
+          ? 'నమస్కారం! నేను GovtSchemeEligibility AI సహాయకుడిని. మీ వయస్సు, వృత్తి, రాష్ట్రం మరియు ఆదాయం వివరాలు చెబితే, మీకు వర్తించే ప్రభుత్వ సంక్షేమ పథకాలను లెక్కిస్తాను.'
           : language === 'hi'
-          ? 'नमस्ते! मैं स्कीम साथी AI सहायक हूँ। अपने व्यवसाय, राज्य, आयु और वार्षिक आय के बारे में बताएं, मैं आपके लिए उपयुक्त सरकारी योजनाओं की पहचान करूँगा।'
-          : 'Hello! I am SchemeSaathi AI Assistant. Tell me about your age, occupation, state, annual income, or land holding, and our multi-agent RAG system will find all eligible government welfare schemes for you.',
+          ? 'नमस्ते! मैं GovtSchemeEligibility AI सहायक हूँ। अपने व्यवसाय, राज्य, आयु और वार्षिक आय के बारे में बताएं, मैं आपके लिए उपयुक्त सरकारी योजनाओं की पहचान करूँगा।'
+          : 'Hello! I am GovtSchemeEligibility AI Assistant. Tell me about your age, occupation, state, annual income, or land holding, and our multi-agent RAG system will find all eligible government welfare schemes for you.',
       timestamp: new Date(),
     },
   ]);
@@ -189,7 +189,7 @@ export const AIChatPage = () => {
             </span>
           </div>
           <h1 className="text-2xl font-bold text-slate-900 mt-1">
-            AI Scheme Assistant (SchemeSaathi)
+            AI Scheme Assistant (GovtSchemeEligibility)
           </h1>
           <p className="text-xs text-slate-600 mt-0.5">
             Grounded in official government guidelines using LLM Reasoning + RAG + Multi-Agent deterministic evaluation.
@@ -249,7 +249,7 @@ export const AIChatPage = () => {
                   {msg.sender === 'ai' && (
                     <div className="flex items-center justify-between pb-2 mb-2 border-b border-slate-100 text-[11px] text-slate-500">
                       <span className="font-bold flex items-center gap-1 text-blue-900">
-                        <Sparkles className="w-3.5 h-3.5 text-amber-500" /> SchemeSaathi Grounded Response
+                        <Sparkles className="w-3.5 h-3.5 text-amber-500" /> GovtSchemeEligibility Grounded Response
                       </span>
                       <button
                         onClick={() => handleSpeakText(msg.text)}

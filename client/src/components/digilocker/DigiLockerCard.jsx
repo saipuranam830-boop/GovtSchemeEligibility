@@ -234,7 +234,7 @@ export const DigiLockerCard = ({ onEligibilityUpdate, className = '' }) => {
 
         {/* Informational Subtext */}
         <p className="text-xs text-blue-200/90 mt-3 pt-3 border-t border-white/10 leading-relaxed">
-          Verify your official government documents (Aadhaar, Income Certificate, Caste Certificate, Domicile) directly via the official DigiLocker API. Verified attributes automatically feed into SchemeSaathi's deterministic Welfare Scheme Eligibility Engine.
+          Verify your official government documents (Aadhaar, Income Certificate, Caste Certificate, Domicile) directly via the official DigiLocker API. Verified attributes automatically feed into GovtSchemeEligibility's deterministic Welfare Scheme Eligibility Engine.
         </p>
       </div>
 
@@ -296,7 +296,7 @@ export const DigiLockerCard = ({ onEligibilityUpdate, className = '' }) => {
                   DigiLocker Partners Portal <ExternalLink className="w-3 h-3 inline" />
                 </a>
               </li>
-              <li>Request an OAuth 2.0 Client ID and Client Secret for SchemeSaathi AI.</li>
+              <li>Request an OAuth 2.0 Client ID and Client Secret for GovtSchemeEligibility.</li>
               <li>
                 Whitelist the Redirect Callback URI in your DigiLocker Partner Dashboard:{' '}
                 <code className="bg-amber-100 px-1 py-0.5 rounded font-mono font-bold text-slate-900">

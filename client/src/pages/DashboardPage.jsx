@@ -180,7 +180,7 @@ export const DashboardPage = () => {
                 Official DigiLocker Verification Successful!
               </h4>
               <p className="text-xs text-emerald-800 mt-0.5">
-                Your DigiLocker account is successfully connected. Verified documents and demographic variables (Income, Caste, Domicile, Age) have been synchronized with your profile and SchemeSaathi's Welfare Scheme Eligibility Engine.
+                Your DigiLocker account is successfully connected. Verified documents and demographic variables (Income, Caste, Domicile, Age) have been synchronized with your profile and GovtSchemeEligibility's Welfare Scheme Eligibility Engine.
               </p>
             </div>
           </div>

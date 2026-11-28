@@ -11,7 +11,7 @@
     "start": "cd server && npm start"
   },
   "keywords": [
-    "schemesaathi",
+    "govtschemeeligibility",
     "government-schemes",
     "agentic-ai",
     "rag",
@@ -20,7 +20,7 @@
     "nodejs",
     "mongodb"
   ],
-  "author": "SchemeSaathi Team",
+  "author": "GovtSchemeEligibility Team",
   "license": "MIT",
   "devDependencies": {
     "concurrently": "^9.1.2"

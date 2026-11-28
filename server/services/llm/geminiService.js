@@ -29,7 +29,7 @@ class LLMService {
 
     const targetLang = langNames[language] || 'English';
 
-    const systemPrompt = `You are "SchemeSaathi AI", an official Government Welfare Scheme Eligibility Assistant for Indian citizens.
+    const systemPrompt = `You are "GovtSchemeEligibility", an official Government Welfare Scheme Eligibility Assistant for Indian citizens.
 Your job is to explain welfare scheme eligibility clearly, accurately, and compassionately to rural citizens, farmers, students, women, and senior citizens.
 
 CRITICAL RULES:

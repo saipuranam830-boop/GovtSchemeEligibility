@@ -5,7 +5,7 @@ const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
-  const [token, setToken] = useState(() => localStorage.getItem('schemesaathi_token') || null);
+  const [token, setToken] = useState(() => localStorage.getItem('govtschemeeligibility_token') || localStorage.getItem('schemesaathi_token') || null);
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -33,6 +33,7 @@ export const AuthProvider = ({ children }) => {
       if (res.data.success) {
         setToken(res.data.token);
         setUser(res.data.user);
+        localStorage.setItem('govtschemeeligibility_token', res.data.token);
         localStorage.setItem('schemesaathi_token', res.data.token);
         return res.data;
       }
@@ -46,6 +47,7 @@ export const AuthProvider = ({ children }) => {
     if (res.data.success) {
       setToken(res.data.token);
       setUser(res.data.user);
+      localStorage.setItem('govtschemeeligibility_token', res.data.token);
       localStorage.setItem('schemesaathi_token', res.data.token);
       return res.data;
     }
@@ -57,6 +59,7 @@ export const AuthProvider = ({ children }) => {
     if (res.data.success) {
       setToken(res.data.token);
       setUser(res.data.user);
+      localStorage.setItem('govtschemeeligibility_token', res.data.token);
       localStorage.setItem('schemesaathi_token', res.data.token);
       return res.data;
     }
@@ -66,6 +69,7 @@ export const AuthProvider = ({ children }) => {
   const logout = () => {
     setToken(null);
     setUser(null);
+    localStorage.removeItem('govtschemeeligibility_token');
     localStorage.removeItem('schemesaathi_token');
   };
 

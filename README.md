@@ -1,5 +1,5 @@
 # GovtSchemeEligibility
-## Government Welfare Scheme Eligibility Assistant (SchemeSaathi AI)
+## Government Welfare Scheme Eligibility Assistant (GovtSchemeEligibility)
 
 An **Agentic AI + RAG-Powered Government Welfare Scheme Eligibility Assistant** designed for Indian citizens (farmers, students, women beneficiaries, rural citizens, and senior citizens) to discover welfare schemes, verify deterministic eligibility, audit supporting documents, receive step-by-step application guidance, and monitor deadlines.
 
@@ -217,7 +217,7 @@ The agent classifies status into `Eligible`, `Potentially Eligible`, `Not Eligib
 ---
 
 ### 10. Official DigiLocker API Integration & Verification
-SchemeSaathi AI includes official DigiLocker API integration following the Government of India DigiLocker / MeriPehchan OAuth 2.0 specification:
+GovtSchemeEligibility includes official DigiLocker API integration following the Government of India DigiLocker / MeriPehchan OAuth 2.0 specification:
 
 - **OAuth 2.0 Authorization Flow**:
   - Secure server-side code exchange (`/api/digilocker/callback`) protecting client secrets and access tokens.

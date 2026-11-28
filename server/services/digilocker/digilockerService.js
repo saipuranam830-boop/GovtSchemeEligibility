@@ -1,10 +1,10 @@
 /**
  * Official DigiLocker OAuth 2.0 & Document Verification Service
- * SchemeSaathi AI - Government Welfare Assistant
+ * GovtSchemeEligibility - Government Welfare Assistant
  *
  * Implements official MeriPehchan / DigiLocker OAuth 2.0 authorization,
  * secure token exchange, issued document retrieval, and attributes synchronization
- * with SchemeSaathi's deterministic Welfare Scheme Eligibility Engine.
+ * with GovtSchemeEligibility's deterministic Welfare Scheme Eligibility Engine.
  */
 
 const crypto = require('crypto');

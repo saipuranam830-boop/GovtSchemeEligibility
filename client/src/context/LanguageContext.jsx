@@ -31,7 +31,7 @@ const translations = {
     prompt2: 'I am a student looking for scholarships and higher education fee aid.',
     prompt3: 'I am a senior citizen looking for pension schemes.',
     prompt4: 'I am a woman entrepreneur looking for business financial support.',
-    whyChooseUs: 'Why Use SchemeSaathi AI?',
+    whyChooseUs: 'Why Use GovtSchemeEligibility?',
     whySubtitle: 'An intelligent bridge connecting citizens to official welfare benefits without middlemen.',
     feature1Title: 'Personalized Eligibility',
     feature1Desc: 'Deterministic multi-agent verification comparing your age, income, and occupation with exact rules.',
@@ -73,7 +73,7 @@ const translations = {
     disclaimer: 'Based on available official criteria, you appear potentially eligible. Final approval and fund disbursement remain subject to official verification by the respective Government department.',
   },
   te: {
-    brandName: 'GovtSchemeEligibility (స్కీమ్ సాథీ)',
+    brandName: 'GovtSchemeEligibility',
     tagline: 'ప్రభుత్వ సంక్షేమ పథకాల అర్హత సహాయకుడు',
     chooseLanguage: 'మీ భాషను ఎంచుకోండి',
     selectLangSubtitle: 'ప్రభుత్వ పథకాలను సులభంగా తెలుసుకోవడానికి మీ ప్రాధాన్యత భాషను ఎంచుకోండి.',
@@ -102,7 +102,7 @@ const translations = {
     prompt2: 'నేను కళాశాల విద్యార్థిని, స్కాలర్‌షిప్‌ల కోసం చూస్తున్నాను.',
     prompt3: 'నేను వృద్ధుడను, పెన్షన్ పథకాల వివరాలు కావాలి.',
     prompt4: 'నేను మహిళా వ్యాపారిని, ఆర్థిక సహాయం పథకాలు కావాలి.',
-    whyChooseUs: 'స్కీమ్ సాథీ AI ఎందుకు?',
+    whyChooseUs: 'GovtSchemeEligibility AI ఎందుకు?',
     whySubtitle: 'మధ్యవర్తులు లేకుండా పౌరులను నేరుగా ప్రభుత్వ ప్రయోజనాలకు అనుసంధానించే నమ్మకమైన వ్యవస్థ.',
     feature1Title: 'వ్యక్తిగత అర్హత తనిఖీ',
     feature1Desc: 'మీ వయస్సు, ఆదాయం మరియు వృత్తి ఆధారంగా ఖచ్చితమైన అర్హత విశ్లేషణ.',
@@ -144,7 +144,7 @@ const translations = {
     disclaimer: 'అందుబాటులో ఉన్న అధికారిక నిబంధనల ప్రకారం మీరు అర్హులుగా గుర్తించబడ్డారు. తుది ఆమోదం సంబంధిత ప్రభుత్వ శాఖ నిర్ణయంపై ఆధారపడి ఉంటుంది.',
   },
   hi: {
-    brandName: 'GovtSchemeEligibility (स्कीम साथी)',
+    brandName: 'GovtSchemeEligibility',
     tagline: 'सरकारी कल्याणकारी योजना पात्रता सहायक',
     chooseLanguage: 'अपनी भाषा चुनें',
     selectLangSubtitle: 'सरकारी योजनाओं तक निर्बाध पहुंच के लिए अपनी पसंदीदा भाषा चुनें।',
@@ -173,7 +173,7 @@ const translations = {
     prompt2: 'मैं एक छात्र हूँ और छात्रवृत्ति (Scholarship) की तलाश में हूँ।',
     prompt3: 'मैं एक वरिष्ठ नागरिक हूँ और पेंशन योजनाओं की जानकारी चाहता हूँ।',
     prompt4: 'मैं एक महिला उद्यमी हूँ और व्यावसायिक वित्तीय सहायता चाहती हूँ।',
-    whyChooseUs: 'स्कीम साथी AI क्यों चुनें?',
+    whyChooseUs: 'GovtSchemeEligibility AI क्यों चुनें?',
     whySubtitle: 'बिना बिचौलियों के नागरिकों को सीधे सरकारी लाभों से जोड़ने वाला विश्वसनीय मंच।',
     feature1Title: 'व्यक्तिगत पात्रता जांच',
     feature1Desc: 'आपकी आयु, आय और व्यवसाय के आधार पर सटीक नियमों से मिलान।',
@@ -220,15 +220,17 @@ const LanguageContext = createContext();
 
 export const LanguageProvider = ({ children }) => {
   const [language, setLanguageState] = useState(() => {
-    return localStorage.getItem('schemesaathi_lang') || 'en';
+    return localStorage.getItem('govtschemeeligibility_lang') || localStorage.getItem('schemesaathi_lang') || 'en';
   });
 
   const [hasChosenLanguage, setHasChosenLanguage] = useState(() => {
-    return Boolean(localStorage.getItem('schemesaathi_lang_chosen'));
+    return Boolean(localStorage.getItem('govtschemeeligibility_lang_chosen') || localStorage.getItem('schemesaathi_lang_chosen'));
   });
 
   const setLanguage = (lang) => {
     setLanguageState(lang);
+    localStorage.setItem('govtschemeeligibility_lang', lang);
+    localStorage.setItem('govtschemeeligibility_lang_chosen', 'true');
     localStorage.setItem('schemesaathi_lang', lang);
     localStorage.setItem('schemesaathi_lang_chosen', 'true');
     setHasChosenLanguage(true);

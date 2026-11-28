@@ -68,8 +68,8 @@ const sendViaEmailJS = async (toEmail, recipientName, otp) => {
       passcode: otp,
       code: otp,
       validity_time: '10 minutes',
-      app_name: 'SchemeSaathi AI',
-      message: `Your SchemeSaathi verification code is ${otp}. Valid for 10 minutes.`,
+      app_name: 'GovtSchemeEligibility',
+      message: `Your GovtSchemeEligibility verification code is ${otp}. Valid for 10 minutes.`,
     },
   };
 
@@ -160,14 +160,14 @@ const sendPasswordResetOtpEmail = async (toEmail, recipientName, otp) => {
     <body>
       <div class="container">
         <div class="header">
-          <div class="badge">🇮🇳 SchemeSaathi AI Official Portal</div>
+          <div class="badge">🇮🇳 GovtSchemeEligibility Official Portal</div>
           <h1 class="title">Password Reset OTP</h1>
           <p class="subtitle">Citizen Welfare & Scheme Eligibility Portal</p>
         </div>
         <div class="content">
           <div class="greeting">Namaste, ${recipientName || 'Citizen'}</div>
           <p class="message">
-            We received a request to reset the password for your SchemeSaathi citizen account. Use the one-time verification code below to verify your identity and set a new password.
+            We received a request to reset the password for your GovtSchemeEligibility citizen account. Use the one-time verification code below to verify your identity and set a new password.
           </p>
           
           <div class="otp-box">
@@ -177,7 +177,7 @@ const sendPasswordResetOtpEmail = async (toEmail, recipientName, otp) => {
           </div>
 
           <div class="warning-box">
-            ⚠️ <strong>Security Notice:</strong> Do not share this OTP with anyone, including SchemeSaathi agents or government officials. Our team will never ask for your OTP.
+            ⚠️ <strong>Security Notice:</strong> Do not share this OTP with anyone, including GovtSchemeEligibility agents or government officials. Our team will never ask for your OTP.
           </div>
 
           <p class="message" style="margin-bottom: 0; font-size: 13px;">
@@ -185,7 +185,7 @@ const sendPasswordResetOtpEmail = async (toEmail, recipientName, otp) => {
           </p>
         </div>
         <div class="footer">
-          <div class="footer-note">SchemeSaathi AI - Government Welfare Scheme Eligibility Assistant</div>
+          <div class="footer-note">GovtSchemeEligibility - Government Welfare Scheme Eligibility Assistant</div>
           <div class="footer-note">Digital Public Infrastructure for Indian Citizens</div>
         </div>
       </div>
@@ -195,10 +195,10 @@ const sendPasswordResetOtpEmail = async (toEmail, recipientName, otp) => {
 
   try {
     const info = await transporter.sendMail({
-      from: `"SchemeSaathi Portal" <${senderEmail}>`,
+      from: `"GovtSchemeEligibility Portal" <${senderEmail}>`,
       to: toEmail,
-      subject: `[SchemeSaathi] Your Password Reset OTP: ${otp}`,
-      text: `Namaste ${recipientName || 'Citizen'},\n\nYour SchemeSaathi password reset OTP is: ${otp}\n\nThis OTP is valid for 10 minutes. Do not share it with anyone.\n\nSchemeSaathi AI Portal`,
+      subject: `[GovtSchemeEligibility] Your Password Reset OTP: ${otp}`,
+      text: `Namaste ${recipientName || 'Citizen'},\n\nYour GovtSchemeEligibility password reset OTP is: ${otp}\n\nThis OTP is valid for 10 minutes. Do not share it with anyone.\n\nGovtSchemeEligibility AI Portal`,
       html: htmlContent,
     });
 

@@ -42,7 +42,7 @@ app.get('/api/health', (req, res) => {
   const dbStatus = getStatus();
   res.json({
     status: 'OK',
-    service: 'SchemeSaathi AI - Government Welfare Scheme Eligibility Assistant',
+    service: 'GovtSchemeEligibility - Government Welfare Scheme Eligibility Assistant',
     version: '1.0.0',
     database: dbStatus,
     timestamp: new Date().toISOString(),
@@ -74,7 +74,7 @@ app.get('*', (req, res, next) => {
   if (fs.existsSync(indexPath)) {
     return res.sendFile(indexPath);
   }
-  res.status(404).send('SchemeSaathi AI - Client build not found. Please run "npm run build" in client directory.');
+  res.status(404).send('GovtSchemeEligibility - Client build not found. Please run "npm run build" in client directory.');
 });
 
 // Global Error Handler
@@ -88,7 +88,7 @@ app.use((err, req, res, next) => {
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`\n======================================================`);
-  console.log(`🇮🇳 SchemeSaathi AI Server running on http://localhost:${PORT}`);
+  console.log(`🇮🇳 GovtSchemeEligibility Server running on http://localhost:${PORT}`);
   console.log(`   Mode: ${process.env.NODE_ENV || 'development'}`);
   console.log(`   Health Check: http://localhost:${PORT}/api/health`);
   console.log(`======================================================\n`);

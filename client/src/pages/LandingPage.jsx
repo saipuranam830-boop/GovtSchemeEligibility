@@ -229,7 +229,7 @@ export const LandingPage = () => {
               Agentic AI System Architecture
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-white mt-3">
-              How SchemeSaathi AI Works For You
+              How GovtSchemeEligibility Works For You
             </h2>
             <p className="text-sm text-slate-300 mt-2">
               A continuous 3-step citizen verification journey powered by 6 autonomous agents and Retrieval-Augmented Generation.

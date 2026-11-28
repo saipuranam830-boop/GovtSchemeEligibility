@@ -2,7 +2,9 @@ import axios from 'axios';
 
 const getBaseUrl = () => {
   // Check user-stored override or environment variable
-  const storedUrl = typeof localStorage !== 'undefined' ? localStorage.getItem('schemesaathi_api_url') : null;
+  const storedUrl = typeof localStorage !== 'undefined'
+    ? (localStorage.getItem('govtschemeeligibility_api_url') || localStorage.getItem('schemesaathi_api_url'))
+    : null;
   if (storedUrl) {
     return storedUrl;
   }
@@ -24,7 +26,7 @@ const api = axios.create({
 
 // Request Interceptor: Attach JWT Token
 api.interceptors.request.use((config) => {
-  const token = localStorage.getItem('schemesaathi_token');
+  const token = localStorage.getItem('govtschemeeligibility_token') || localStorage.getItem('schemesaathi_token');
   if (token) {
     config.headers.Authorization = `Bearer ${token}`;
   }

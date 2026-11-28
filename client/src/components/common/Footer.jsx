@@ -12,7 +12,7 @@ export const Footer = () => {
           {/* Col 1: Brand & Research Scope */}
           <div className="md:col-span-1 space-y-4">
             <div>
-              <span className="text-lg font-bold text-white tracking-tight">SchemeSaathi AI</span>
+              <span className="text-lg font-bold text-white tracking-tight">GovtSchemeEligibility</span>
               <p className="text-xs text-amber-400 font-medium">Government Scheme Assistant</p>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
@@ -130,7 +130,7 @@ export const Footer = () => {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-slate-400" />
-                <span>support@schemesaathi.gov.in</span>
+                <span>support@govtschemeeligibility.gov.in</span>
               </div>
             </div>
           </div>
@@ -139,7 +139,7 @@ export const Footer = () => {
         {/* Disclaimer & Copyright */}
         <div className="mt-10 pt-6 border-t border-slate-800 text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p className="max-w-2xl text-[11px] leading-relaxed">
-            <strong>Disclaimer:</strong> SchemeSaathi AI provides algorithmic eligibility estimations based on official public welfare guidelines. Final approval, benefit sanction, and fund disbursements are strictly subject to verification by designated Government departments and authorized officials.
+            <strong>Disclaimer:</strong> GovtSchemeEligibility provides algorithmic eligibility estimations based on official public welfare guidelines. Final approval, benefit sanction, and fund disbursements are strictly subject to verification by designated Government departments and authorized officials.
           </p>
           <div className="flex items-center gap-1 text-[11px] shrink-0">
             <span>Built for Citizen Welfare with</span>

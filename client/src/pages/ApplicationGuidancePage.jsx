@@ -92,7 +92,7 @@ export const ApplicationGuidancePage = () => {
       desc: 'Keep the Application Reference / Ack Number safe to track progress until disbursement.',
       tips: [
         'Save the Acknowledgement PDF file.',
-        'Add the reference number to your SchemeSaathi Saved Schemes tracker.',
+        'Add the reference number to your GovtSchemeEligibility Saved Schemes tracker.',
         'Track periodic status updates via portal or SMS notifications.',
       ],
       actionText: 'View Saved Schemes Tracker',

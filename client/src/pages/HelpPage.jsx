@@ -21,8 +21,8 @@ export const HelpPage = () => {
 
   const faqs = [
     {
-      q: 'How does eligibility checking work in SchemeSaathi AI?',
-      a: 'SchemeSaathi AI uses deterministic multi-agent evaluation combined with Retrieval-Augmented Generation (RAG). When you input your age, occupation, annual income, land holding, and state, our Eligibility Agent compares these exact variables against the official scheme guidelines to determine if you are Eligible, Potentially Eligible, or Not Eligible without making unsubstantiated claims.',
+      q: 'How does eligibility checking work in GovtSchemeEligibility?',
+      a: 'GovtSchemeEligibility uses deterministic multi-agent evaluation combined with Retrieval-Augmented Generation (RAG). When you input your age, occupation, annual income, land holding, and state, our Eligibility Agent compares these exact variables against the official scheme guidelines to determine if you are Eligible, Potentially Eligible, or Not Eligible without making unsubstantiated claims.',
     },
     {
       q: 'How is my citizen data and document information used?',
@@ -34,7 +34,7 @@ export const HelpPage = () => {
     },
     {
       q: 'How do I apply for a scheme once I find out I am eligible?',
-      a: 'SchemeSaathi AI provides verified direct links to the official government application portals for each scheme, alongside step-by-step guidance on how to fill the form, upload documents, and track sanction status.',
+      a: 'GovtSchemeEligibility provides verified direct links to the official government application portals for each scheme, alongside step-by-step guidance on how to fill the form, upload documents, and track sanction status.',
     },
     {
       q: 'How does document verification work in the Document Locker?',
@@ -42,7 +42,7 @@ export const HelpPage = () => {
     },
     {
       q: 'What if I am from a rural area and cannot type in English?',
-      a: 'SchemeSaathi AI natively supports Telugu (తెలుగు), Hindi (हिन्दी), and English. You can switch your preferred language at any time, ask questions in your mother tongue, and even use the built-in microphone for voice assistance.',
+      a: 'GovtSchemeEligibility natively supports Telugu (తెలుగు), Hindi (हिन्दी), and English. You can switch your preferred language at any time, ask questions in your mother tongue, and even use the built-in microphone for voice assistance.',
     },
   ];
 
