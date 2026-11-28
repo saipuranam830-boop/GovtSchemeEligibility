@@ -106,6 +106,17 @@ export const ForgotPasswordPage = () => {
     }
   };
 
+  const maskEmail = (val) => {
+    if (!val) return 'your registered email';
+    if (!val.includes('@')) {
+      const clean = String(val).trim();
+      return clean.length >= 6 ? `${clean.slice(0, 2)}******${clean.slice(-2)}` : 'your mobile';
+    }
+    const [name, domain] = val.split('@');
+    if (name.length <= 2) return `${name[0]}***@${domain}`;
+    return `${name.slice(0, 2)}***@${domain}`;
+  };
+
   const formatTimer = (seconds) => {
     const mins = Math.floor(seconds / 60);
     const secs = seconds % 60;
@@ -180,7 +191,7 @@ export const ForgotPasswordPage = () => {
                     <span>OTP Sent Directly to Registered Gmail</span>
                   </div>
                   <p className="text-emerald-800 text-[12px] leading-relaxed">
-                    A 6-digit verification code has been dispatched directly to <strong className="font-semibold text-emerald-950">{destinationEmail}</strong>.
+                    A 6-digit verification code has been dispatched directly to <strong className="font-semibold text-emerald-950">{maskEmail(destinationEmail)}</strong>.
                   </p>
                   <div className="flex items-center justify-between text-[11px] text-emerald-700 mt-2.5 pt-2 border-t border-emerald-200/60">
                     <span>⏱️ Valid for: {formatTimer(timerSeconds)}</span>

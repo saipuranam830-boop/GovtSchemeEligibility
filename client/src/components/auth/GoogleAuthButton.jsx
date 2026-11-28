@@ -134,24 +134,6 @@ export const GoogleAuthButton = ({ mode = 'signup', onSuccess, onError }) => {
     launchGoogleAccountChooser(cleanId);
   };
 
-  const handleQuickLoginAsSai = async () => {
-    setLoading(true);
-    try {
-      await googleLogin({
-        userInfo: {
-          email: 'saipuranam830@gmail.com',
-          name: 'Sai Puranam',
-          picture: 'https://lh3.googleusercontent.com/a/default-user=s96-c',
-        },
-      });
-      setShowConfigModal(false);
-      onSuccess?.();
-    } catch (err) {
-      onError?.(err.message || 'Google login failed.');
-    } finally {
-      setLoading(false);
-    }
-  };
 
   return (
     <div className="w-full">
@@ -218,21 +200,6 @@ export const GoogleAuthButton = ({ mode = 'signup', onSuccess, onError }) => {
               Google requires a free <strong>Google OAuth Client ID</strong> to show your browser's active Gmail accounts popup.
             </div>
 
-            {/* Quick 1-Click option for saipuranam830@gmail.com */}
-            <div className="mb-4 p-3 bg-blue-50 border border-blue-200 rounded-xl flex items-center justify-between gap-3">
-              <div className="text-left">
-                <span className="text-[11px] font-bold text-blue-900 block">Continue with your Gmail:</span>
-                <span className="text-xs font-semibold text-slate-800">saipuranam830@gmail.com</span>
-              </div>
-              <button
-                type="button"
-                onClick={handleQuickLoginAsSai}
-                disabled={loading}
-                className="py-1.5 px-3 rounded-lg bg-blue-900 hover:bg-blue-950 text-white text-xs font-bold transition shadow-xs shrink-0 cursor-pointer"
-              >
-                {loading ? 'Logging In...' : '1-Click Login'}
-              </button>
-            </div>
 
             {/* Client ID Setup Form */}
             <form onSubmit={handleSaveClientId} className="space-y-3 border-t border-slate-100 pt-3">
